@@ -129,21 +129,6 @@
   margin-bottom: clamp(20px, 3vw, 28px);
 }
 
-.zone-tag-kicker {
-  display: inline-block;
-  font-family: var(--font-heading, 'Plus Jakarta Sans', sans-serif);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--accent-primary);
-  margin-bottom: 0.4rem;
-}
-
-[data-theme="light"] .zone-tag-kicker {
-  color: var(--accent-primary);
-}
-
 .zone-main-heading {
   font-family: var(--font-heading, 'Plus Jakarta Sans', sans-serif);
   font-size: clamp(1.4rem, 2.2vw, 1.85rem);
