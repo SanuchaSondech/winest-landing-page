@@ -2,6 +2,8 @@
 
 เว็บไซต์หลักสำหรับค่าย VTuber WINEST (หน้าแรก, แนะนำค่าย, โปรไฟล์สมาชิก และหน้าบริการงานวาด/คอมมิชชัน)
 
+ดูเว็บจริง: https://winest.vercel.app/
+
 ## Tech Stack
 
 - Astro (`@astrojs/sitemap`)
